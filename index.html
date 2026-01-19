@@ -1,0 +1,1782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparency Builders | Design-Build • Trade Services • Project Management | Sacramento Area</title>
+    <meta name="description" content="With Transparency Builders, you're never in the dark. Design-build projects, trade services, and project management — all tracked in your personal client portal. Serving Sacramento Area. Call (916) 555-1234.">
+    <link rel="canonical" href="https://transparencybuilders.com/">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/city-service-template-styles.css">
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "LocalBusiness",
+                "name": "Transparency Builders",
+                "description": "Design-build projects, trade services, and project management with full transparency via client portal.",
+                "telephone": "(916) 555-1234",
+                "url": "https://transparencybuilders.com/",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Sacramento",
+                    "addressRegion": "CA"
+                },
+                "areaServed": ["Sacramento", "El Dorado Hills", "Folsom", "Roseville"],
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "4.9",
+                    "reviewCount": "127"
+                }
+            },
+            {
+                "@type": "Organization",
+                "name": "Transparency Builders",
+                "logo": "https://transparencybuilders.com/logo.png",
+                "sameAs": [
+                    "https://www.facebook.com/transparencybuilders",
+                    "https://www.instagram.com/transparencybuilders"
+                ]
+            },
+            {
+                "@type": "WebSite",
+                "name": "Transparency Builders",
+                "url": "https://transparencybuilders.com/"
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        /* Extended color palette for homepage */
+        :root {
+            /* Primary color scale (based on --color-primary: #1e40af) */
+            --color-primary-50: #eff6ff;
+            --color-primary-100: #dbeafe;
+            --color-primary-200: #bfdbfe;
+            --color-primary-300: #93c5fd;
+            --color-primary-400: #60a5fa;
+            --color-primary-500: #3b82f6;
+            --color-primary-600: #2563eb;
+            --color-primary-700: #1d4ed8;
+            --color-primary-800: #1e40af;
+            --color-primary-900: #1e3a8a;
+
+            /* Font alias */
+            --font-display: var(--font-heading);
+        }
+
+        /* Homepage-specific styles */
+        .hero--homepage {
+            background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-primary-dark) 50%, var(--color-primary) 100%);
+            padding: var(--spacing-4xl) 0;
+            padding-top: calc(var(--spacing-4xl) + 2rem);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero--homepage::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.6;
+        }
+
+        .hero--homepage::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 60%;
+            height: 200%;
+            background: radial-gradient(ellipse at center, rgba(255,255,255,0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero--homepage .hero__container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero--homepage .hero__content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero--homepage .hero__headline {
+            color: white;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .hero--homepage .hero__subheadline {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.125rem;
+            max-width: 700px;
+            margin: 0 auto var(--spacing-xl);
+            line-height: 1.6;
+        }
+
+        .hero--homepage .hero__cta-group {
+            justify-content: center;
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .hero--homepage .hero__headline-accent {
+            color: var(--color-accent);
+        }
+
+        .btn--outline-light {
+            background: transparent;
+            color: white;
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        .btn--outline-light:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+
+        .path-cards__heading {
+            grid-column: 1 / -1;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 1.125rem;
+            margin-bottom: var(--spacing-md);
+            font-weight: 500;
+        }
+
+        .path-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-2xl);
+        }
+
+        @media (max-width: 768px) {
+            .path-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .path-card {
+            background: white;
+            border-radius: var(--radius-xl);
+            padding: var(--spacing-xl);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .path-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .path-card__icon {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .path-card__label {
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 1.125rem;
+            color: var(--color-primary-700);
+            margin-bottom: var(--spacing-sm);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .path-card__description {
+            color: var(--color-gray-600);
+            font-size: 0.9375rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .path-card__cta {
+            color: var(--color-primary-600);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+        }
+
+        /* Portal Features Section */
+        .portal-section {
+            background: var(--color-gray-50);
+        }
+
+        .portal-features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-lg);
+            margin: var(--spacing-2xl) 0;
+        }
+
+        @media (max-width: 768px) {
+            .portal-features {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .portal-feature {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            padding: var(--spacing-lg);
+            background: white;
+            border-radius: var(--radius-lg);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .portal-feature__icon {
+            width: 48px;
+            height: 48px;
+            background: var(--color-primary-100);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-primary-600);
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .portal-feature__text {
+            font-weight: 500;
+            color: var(--color-gray-800);
+        }
+
+        .portal-callout {
+            background: var(--color-primary-50);
+            border-left: 4px solid var(--color-primary-500);
+            padding: var(--spacing-lg);
+            border-radius: 0 var(--radius-md) var(--radius-md) 0;
+            margin-top: var(--spacing-xl);
+        }
+
+        .portal-callout__question {
+            font-weight: 600;
+            color: var(--color-gray-900);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .portal-callout__answer {
+            color: var(--color-gray-700);
+        }
+
+        /* Three Divisions Section */
+        .divisions-section {
+            padding: var(--spacing-4xl) 0;
+        }
+
+        .division {
+            margin-bottom: var(--spacing-3xl);
+            padding-bottom: var(--spacing-3xl);
+            border-bottom: 1px solid var(--color-gray-200);
+        }
+
+        .division:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .division__header {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .division__icon {
+            font-size: 2rem;
+        }
+
+        .division__title {
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 1.75rem;
+            color: var(--color-gray-900);
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+
+        .division__subtitle {
+            color: var(--color-gray-600);
+            margin-bottom: var(--spacing-xl);
+            font-size: 1.125rem;
+        }
+
+        .service-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-lg);
+            align-items: stretch;
+        }
+
+        @media (max-width: 992px) {
+            .service-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .service-cards {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+
+        .service-card {
+            background: white;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        .service-card__image {
+            width: 100%;
+            height: 160px;
+            min-height: 160px;
+            background: var(--color-gray-200);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--color-gray-400);
+            position: relative;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .service-card__image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 0.3s ease;
+            display: block;
+        }
+
+        .service-card:hover .service-card__image img {
+            transform: scale(1.05);
+        }
+
+        .service-card__image-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(0,0,0,0) 50%, rgba(0,0,0,0.4) 100%);
+            pointer-events: none;
+        }
+
+        .service-card__content {
+            padding: var(--spacing-md) var(--spacing-lg) var(--spacing-lg);
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .service-card__title {
+            font-weight: 700;
+            font-size: 1.0625rem;
+            color: var(--color-gray-900);
+            margin-bottom: var(--spacing-xs);
+            line-height: 1.3;
+        }
+
+        .service-card__description {
+            font-size: 0.8125rem;
+            color: var(--color-gray-600);
+            margin-bottom: var(--spacing-sm);
+            flex: 1;
+            line-height: 1.4;
+        }
+
+        .service-card__cta {
+            color: var(--color-primary-600);
+            font-weight: 600;
+            font-size: 0.8125rem;
+            margin-top: auto;
+        }
+
+        /* Project Management Sub-Services */
+        .sub-services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-xl);
+            margin: var(--spacing-xl) 0;
+        }
+
+        @media (max-width: 768px) {
+            .sub-services {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .sub-service {
+            text-align: center;
+            padding: var(--spacing-xl);
+        }
+
+        .sub-service__icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .sub-service__title {
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--color-gray-900);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .sub-service__description {
+            color: var(--color-gray-600);
+            font-size: 0.9375rem;
+        }
+
+        .division__tagline {
+            text-align: center;
+            font-style: italic;
+            color: var(--color-gray-600);
+            margin: var(--spacing-xl) 0;
+            font-size: 1.125rem;
+        }
+
+        /* Programs Table */
+        .programs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: var(--spacing-xl) 0;
+        }
+
+        .programs-table th,
+        .programs-table td {
+            padding: var(--spacing-md) var(--spacing-lg);
+            text-align: left;
+            border-bottom: 1px solid var(--color-gray-200);
+        }
+
+        .programs-table th {
+            background: var(--color-gray-100);
+            font-weight: 600;
+            color: var(--color-gray-800);
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+
+        .programs-table td {
+            color: var(--color-gray-700);
+        }
+
+        .programs-table tr:hover td {
+            background: var(--color-gray-50);
+        }
+
+        .programs-table__savings {
+            color: var(--color-success-600);
+            font-weight: 600;
+        }
+
+        /* Process Section */
+        .process-section {
+            background: var(--color-primary-900);
+            color: white;
+            padding: var(--spacing-4xl) 0;
+        }
+
+        .process-section .section__title,
+        .process-section .section__subtitle {
+            color: white;
+        }
+
+        .process-section .section__subtitle {
+            opacity: 0.9;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-lg);
+            margin: var(--spacing-2xl) 0;
+        }
+
+        @media (max-width: 992px) {
+            .process-steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .process-steps {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .process-step {
+            text-align: center;
+            padding: var(--spacing-lg);
+        }
+
+        .process-step__number {
+            width: 48px;
+            height: 48px;
+            background: var(--color-primary-500);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin: 0 auto var(--spacing-md);
+        }
+
+        .process-step__title {
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: var(--spacing-xs);
+            color: white;
+        }
+
+        .process-step__description {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.5;
+        }
+
+        .process-notes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-2xl);
+            padding-top: var(--spacing-xl);
+            border-top: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .process-notes {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .process-note {
+            text-align: center;
+            padding: var(--spacing-md);
+        }
+
+        .process-note__division {
+            font-family: var(--font-display);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: var(--spacing-xs);
+            color: #f59e0b;
+        }
+
+        .process-note__text {
+            font-size: 0.9375rem;
+            color: rgba(255, 255, 255, 0.95);
+            line-height: 1.5;
+        }
+
+        /* Stats Bar */
+        .stats-section {
+            background: var(--color-gray-900);
+            padding: var(--spacing-3xl) 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-xl);
+        }
+
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .stat-item {
+            text-align: center;
+            color: white;
+        }
+
+        .stat-item__value {
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 3rem;
+            color: #f59e0b;
+            line-height: 1;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .stat-item__label {
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            background: var(--color-gray-50);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-xl);
+        }
+
+        @media (max-width: 992px) {
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: var(--spacing-xl);
+            border-radius: var(--radius-lg);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .testimonial-card__stars {
+            color: var(--color-warning-400);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .testimonial-card__quote {
+            color: var(--color-gray-700);
+            font-size: 0.9375rem;
+            line-height: 1.6;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .testimonial-card__author {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+        }
+
+        .testimonial-card__avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .testimonial-card__name {
+            font-weight: 600;
+            color: var(--color-gray-900);
+        }
+
+        .testimonial-card__service {
+            font-size: 0.875rem;
+            color: var(--color-gray-500);
+        }
+
+        /* Gallery Section */
+        .gallery-filters {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .gallery-filter {
+            padding: var(--spacing-sm) var(--spacing-lg);
+            background: var(--color-gray-100);
+            border: none;
+            border-radius: var(--radius-full);
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .gallery-filter.active,
+        .gallery-filter:hover {
+            background: var(--color-primary-600);
+            color: white;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-lg);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            background: var(--color-gray-200);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-item__overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: var(--spacing-lg);
+            color: white;
+        }
+
+        .gallery-item:hover .gallery-item__overlay {
+            opacity: 1;
+        }
+
+        .gallery-item__title {
+            font-weight: 600;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .gallery-item__type {
+            font-size: 0.875rem;
+            opacity: 0.8;
+        }
+
+        /* Service Areas */
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-xl);
+        }
+
+        .area-link {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            padding: var(--spacing-md) var(--spacing-lg);
+            background: white;
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            color: var(--color-gray-700);
+            font-weight: 500;
+            transition: all 0.2s ease;
+            border: 1px solid var(--color-gray-200);
+        }
+
+        .area-link:hover {
+            background: var(--color-primary-50);
+            border-color: var(--color-primary-200);
+            color: var(--color-primary-700);
+        }
+
+        .area-link i {
+            color: var(--color-primary-500);
+        }
+
+        /* FAQ Section */
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(135deg, var(--color-primary-800) 0%, var(--color-primary-900) 100%);
+            padding: var(--spacing-4xl) 0;
+        }
+
+        .final-cta .section__title,
+        .final-cta .section__subtitle {
+            color: white;
+        }
+
+        .final-cta .contact-form {
+            max-width: 700px;
+            margin: var(--spacing-2xl) auto 0;
+            background: white;
+            padding: var(--spacing-2xl);
+            border-radius: var(--radius-xl);
+        }
+
+        /* Service type dropdown with groups */
+        .form-optgroup {
+            font-weight: 700;
+            color: var(--color-gray-900);
+        }
+    </style>
+</head>
+<body>
+    <!-- 1. HEADER (Sticky) -->
+    <header class="site-header" id="header">
+        <div class="header-container">
+            <a href="/" class="logo">
+                <span class="logo-icon"><i class="fas fa-hard-hat"></i></span>
+                <span>Transparency Builders</span>
+            </a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="/projects/" class="nav-link">Projects</a>
+                <a href="/trades/" class="nav-link">Trades</a>
+                <a href="/project-management/" class="nav-link">Management</a>
+                <a href="/areas/" class="nav-link">Areas</a>
+                <a href="/about/" class="nav-link">About</a>
+                <a href="/reviews/" class="nav-link">Reviews</a>
+            </nav>
+            <div class="header-cta">
+                <a href="/portal/" class="nav-link" style="margin-right: var(--spacing-md);"><i class="fas fa-user-circle"></i> Client Portal</a>
+                <a href="tel:(916) 555-1234" class="header-phone"><i class="fas fa-phone"></i><span>(916) 555-1234</span></a>
+                <a href="/estimate/" class="btn btn--primary btn--sm">Estimate</a>
+                <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- 2. HERO SECTION (Three-Path Routing) -->
+        <section class="hero hero--homepage">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__headline">ONE CONTRACTOR. EVERY TRADE.<br><span class="hero__headline-accent">TOTAL TRANSPARENCY.</span></h1>
+                    <p class="hero__subheadline">Design-build projects. Individual trade work. Project management. All tracked in your personal client portal — from first call to final walkthrough.</p>
+                    <div class="hero__cta-group">
+                        <a href="/estimate/" class="btn btn--primary btn--lg"><i class="fas fa-calculator"></i> Get Your Free Estimate</a>
+                        <a href="/portal/" class="btn btn--outline-light btn--lg"><i class="fas fa-play-circle"></i> How the Portal Works</a>
+                    </div>
+                </div>
+
+                <!-- Path Cards -->
+                <div class="path-cards">
+                    <p class="path-cards__heading">What do you need?</p>
+
+                    <a href="/projects/" class="path-card">
+                        <div class="path-card__icon">🏗️</div>
+                        <div class="path-card__label">PROJECT</div>
+                        <p class="path-card__description">ADU, remodel, addition, or commercial buildout</p>
+                        <span class="path-card__cta">Explore <i class="fas fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="/trades/" class="path-card">
+                        <div class="path-card__icon">🔧</div>
+                        <div class="path-card__label">TRADE SERVICE</div>
+                        <p class="path-card__description">Roofing, HVAC, electrical, plumbing, or concrete</p>
+                        <span class="path-card__cta">Explore <i class="fas fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="/project-management/" class="path-card">
+                        <div class="path-card__icon">📋</div>
+                        <div class="path-card__label">MANAGEMENT</div>
+                        <p class="path-card__description">We manage your project or your contractors</p>
+                        <span class="path-card__cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. TRUST BAR -->
+        <section class="trust-bar">
+            <div class="container">
+                <div class="trust-bar__grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--spacing-xl); text-align: center; padding: var(--spacing-xl) 0;">
+                    <div class="trust-bar__item">
+                        <i class="fas fa-star" style="color: var(--color-warning-400); font-size: 1.5rem; margin-bottom: var(--spacing-sm); display: block;"></i>
+                        <div style="font-weight: 700; color: var(--color-gray-900);">4.9 Rating</div>
+                        <div style="font-size: 0.875rem; color: var(--color-gray-500);">(127 Reviews)</div>
+                    </div>
+                    <div class="trust-bar__item">
+                        <i class="fas fa-certificate" style="color: var(--color-primary-500); font-size: 1.5rem; margin-bottom: var(--spacing-sm); display: block;"></i>
+                        <div style="font-weight: 700; color: var(--color-gray-900);">CA License</div>
+                        <div style="font-size: 0.875rem; color: var(--color-gray-500);">#XXXXXX</div>
+                    </div>
+                    <div class="trust-bar__item">
+                        <i class="fas fa-shield-alt" style="color: var(--color-success-500); font-size: 1.5rem; margin-bottom: var(--spacing-sm); display: block;"></i>
+                        <div style="font-weight: 700; color: var(--color-gray-900);">Fully Insured</div>
+                        <div style="font-size: 0.875rem; color: var(--color-gray-500);">$2M Coverage</div>
+                    </div>
+                    <div class="trust-bar__item">
+                        <i class="fas fa-clipboard-check" style="color: var(--color-info-500); font-size: 1.5rem; margin-bottom: var(--spacing-sm); display: block;"></i>
+                        <div style="font-weight: 700; color: var(--color-gray-900);">Free Estimates</div>
+                        <div style="font-size: 0.875rem; color: var(--color-gray-500);">Same-Day Response</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. THE TRANSPARENCY DIFFERENCE (Portal Showcase) -->
+        <section class="section portal-section">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center;">The Transparency Difference</h2>
+                <p class="section__subtitle" style="text-align: center; max-width: 700px; margin: 0 auto var(--spacing-2xl);">Most contractors disappear after signing the contract. We give you a front-row seat — whether it's a $200,000 build or a $5,000 roof repair.</p>
+
+                <div class="portal-features">
+                    <div class="portal-feature">
+                        <div class="portal-feature__icon"><i class="fas fa-chart-line"></i></div>
+                        <div class="portal-feature__text">Live Budget Tracking</div>
+                    </div>
+                    <div class="portal-feature">
+                        <div class="portal-feature__icon"><i class="fas fa-tasks"></i></div>
+                        <div class="portal-feature__text">Real-Time Task Status</div>
+                    </div>
+                    <div class="portal-feature">
+                        <div class="portal-feature__icon"><i class="fas fa-calendar-alt"></i></div>
+                        <div class="portal-feature__text">Timeline Visibility</div>
+                    </div>
+                    <div class="portal-feature">
+                        <div class="portal-feature__icon"><i class="fas fa-camera"></i></div>
+                        <div class="portal-feature__text">Daily Photo Updates</div>
+                    </div>
+                    <div class="portal-feature">
+                        <div class="portal-feature__icon"><i class="fas fa-folder-open"></i></div>
+                        <div class="portal-feature__text">Document Hub</div>
+                    </div>
+                    <div class="portal-feature">
+                        <div class="portal-feature__icon"><i class="fas fa-comments"></i></div>
+                        <div class="portal-feature__text">Direct Communication</div>
+                    </div>
+                </div>
+
+                <div class="portal-callout">
+                    <p class="portal-callout__question">Do I get portal access for smaller jobs?</p>
+                    <p class="portal-callout__answer">Yes. Every job — from a panel upgrade to a full remodel — gets portal access. The scope scales, but the transparency doesn't.</p>
+                </div>
+
+                <div style="text-align: center; margin-top: var(--spacing-xl);">
+                    <a href="/portal/" class="btn btn--primary btn--lg"><i class="fas fa-desktop"></i> See the Portal in Action</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SERVICES OVERVIEW (Three Divisions) -->
+        <section class="section divisions-section">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center;">WHAT CAN WE DO FOR YOU?</h2>
+                <p class="section__subtitle" style="text-align: center; max-width: 600px; margin: 0 auto var(--spacing-3xl);">One contractor. One point of contact. Every trade in-house or managed.</p>
+
+                <!-- Division 1: Design-Build Projects -->
+                <div class="division">
+                    <div class="division__header">
+                        <span class="division__icon">🏗️</span>
+                        <h3 class="division__title">DESIGN-BUILD PROJECTS</h3>
+                    </div>
+                    <p class="division__subtitle">Full-scope construction from concept to keys</p>
+
+                    <div class="service-cards">
+                        <a href="/projects/adu-construction/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Small backyard ADU cottage" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">ADU Construction</h4>
+                                <p class="service-card__description">Up to $40K in grants available</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/projects/home-additions/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="House addition construction" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Home Additions</h4>
+                                <p class="service-card__description">Second stories, bump-outs</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/projects/remodeling/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/1599791/pexels-photo-1599791.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Modern kitchen remodel" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Kitchen & Bath</h4>
+                                <p class="service-card__description">Full design-build remodels</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/projects/fire-hardening/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/2360673/pexels-photo-2360673.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Fire-resistant metal roof construction" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Fire Hardening</h4>
+                                <p class="service-card__description">Zone 0 + CA Safe Homes Grant</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/projects/electrification/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/2800832/pexels-photo-2800832.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Solar panels on residential roof" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Home Electrification</h4>
+                                <p class="service-card__description">SMUD rebates up to $3K+</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/projects/commercial/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/1098982/pexels-photo-1098982.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Modern commercial office buildout" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Commercial Buildouts</h4>
+                                <p class="service-card__description">TI, office, retail</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div style="text-align: center; margin-top: var(--spacing-xl);">
+                        <a href="/projects/" class="btn btn--secondary btn--lg">View All Design-Build Services →</a>
+                    </div>
+                </div>
+
+                <!-- Division 2: Trade Services -->
+                <div class="division">
+                    <div class="division__header">
+                        <span class="division__icon">🔧</span>
+                        <h3 class="division__title">TRADE SERVICES</h3>
+                    </div>
+                    <p class="division__subtitle">Individual trade work — repair, replace, install</p>
+
+                    <div class="service-cards">
+                        <a href="/trades/roofing/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/18815467/pexels-photo-18815467.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="House roof with shingles" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Roofing</h4>
+                                <p class="service-card__description">Replacement, repair, inspection</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/trades/hvac/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/32497161/pexels-photo-32497161.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="HVAC technician inspecting outdoor unit" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">HVAC</h4>
+                                <p class="service-card__description">AC, furnace, heat pumps, ductwork</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/trades/electrical/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Electrician working on breaker panel" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Electrical</h4>
+                                <p class="service-card__description">Panels, EV, rewire, upgrades</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/trades/plumbing/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Plumber installing pipe fittings" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Plumbing</h4>
+                                <p class="service-card__description">Repipe, water heaters</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/trades/concrete/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/4515180/pexels-photo-4515180.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Masonry worker with cement" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Concrete & Masonry</h4>
+                                <p class="service-card__description">Foundations, flatwork, patios</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                        <a href="/trades/framing/" class="service-card">
+                            <div class="service-card__image">
+                                <img src="https://images.pexels.com/photos/8830259/pexels-photo-8830259.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Wooden house framing under construction" loading="lazy">
+                            </div>
+                            <div class="service-card__content">
+                                <h4 class="service-card__title">Framing & Carpentry</h4>
+                                <p class="service-card__description">Structural, decks, dry rot</p>
+                                <span class="service-card__cta">More →</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div style="text-align: center; margin-top: var(--spacing-xl);">
+                        <a href="/trades/" class="btn btn--secondary btn--lg">View All Trade Services →</a>
+                    </div>
+                </div>
+
+                <!-- Division 3: Project Management -->
+                <div class="division">
+                    <div class="division__header">
+                        <span class="division__icon">📋</span>
+                        <h3 class="division__title">PROJECT MANAGEMENT</h3>
+                    </div>
+                    <p class="division__subtitle">We manage. You own. Full oversight without the build.</p>
+                    <p style="color: var(--color-gray-600); max-width: 700px; margin-bottom: var(--spacing-xl);">Have your own contractors — or want to hire your own? We'll manage the entire project for you.</p>
+
+                    <div class="sub-services">
+                        <div class="sub-service">
+                            <div class="sub-service__icon">👤</div>
+                            <h4 class="sub-service__title">OWNER'S REP</h4>
+                            <p class="sub-service__description">We act as your advocate. Vet contractors, review bids, protect your interests.</p>
+                        </div>
+                        <div class="sub-service">
+                            <div class="sub-service__icon">📊</div>
+                            <h4 class="sub-service__title">CONSTRUCTION MANAGEMENT</h4>
+                            <p class="sub-service__description">Daily oversight, schedule mgmt, quality control, sub coordination</p>
+                        </div>
+                        <div class="sub-service">
+                            <div class="sub-service__icon">📁</div>
+                            <h4 class="sub-service__title">SUPPORT SERVICES</h4>
+                            <p class="sub-service__description">Permits, plans, inspections, lien releases, closeout docs</p>
+                        </div>
+                    </div>
+
+                    <p class="division__tagline">"Same portal. Same transparency. You just don't use our crews."</p>
+
+                    <div style="text-align: center;">
+                        <a href="/project-management/" class="btn btn--secondary btn--lg">Learn About Project Management →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. CALIFORNIA PROGRAMS SECTION -->
+        <section class="section section--alt">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center;">California Rebates & Grants</h2>
+                <p class="section__subtitle" style="text-align: center; max-width: 600px; margin: 0 auto;">We help you take advantage of available programs</p>
+
+                <table class="programs-table">
+                    <thead>
+                        <tr>
+                            <th>Program</th>
+                            <th>Applies To</th>
+                            <th>Potential Savings</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>CA Safe Homes Grant</strong></td>
+                            <td>Fire Hardening, Roofing</td>
+                            <td class="programs-table__savings">TBD (New 2026)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>SMUD Heat Pump Rebates</strong></td>
+                            <td>HVAC, Electrification</td>
+                            <td class="programs-table__savings">Up to $3,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>SMUD Go Electric</strong></td>
+                            <td>Electrical, Electrification</td>
+                            <td class="programs-table__savings">Up to $2,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>CalHFA ADU Grant</strong></td>
+                            <td>ADU Construction</td>
+                            <td class="programs-table__savings">Up to $40,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>TECH Clean CA / HEEHRA</strong></td>
+                            <td>HVAC, Electrification</td>
+                            <td class="programs-table__savings">Up to $8,000+</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Federal Tax Credits</strong></td>
+                            <td>Multiple</td>
+                            <td class="programs-table__savings">Up to 30%</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div style="text-align: center; margin-top: var(--spacing-xl);">
+                    <a href="/california-programs/" class="btn btn--secondary btn--lg"><i class="fas fa-leaf"></i> Learn About Available Programs</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. HOW IT WORKS (Process Section) -->
+        <section class="process-section">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center;">SAME PROCESS. EVERY SERVICE.</h2>
+                <p class="section__subtitle" style="text-align: center; max-width: 700px; margin: 0 auto;">Whether it's a full build or a single trade, you get the same transparency from first call to final walkthrough.</p>
+
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="process-step__number">1</div>
+                        <h4 class="process-step__title">Request Estimate</h4>
+                        <p class="process-step__description">Fill out form or call. Same-day response.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">2</div>
+                        <h4 class="process-step__title">Site Visit & Assess</h4>
+                        <p class="process-step__description">We visit, measure, photograph. Free, always.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">3</div>
+                        <h4 class="process-step__title">Detailed Proposal</h4>
+                        <p class="process-step__description">Line-item quote. No hidden fees. Clear scope.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">4</div>
+                        <h4 class="process-step__title">Portal Access</h4>
+                        <p class="process-step__description">Your portal goes live.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">5</div>
+                        <h4 class="process-step__title">Permits & Scheduling</h4>
+                        <p class="process-step__description">We handle permits & city coord.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">6</div>
+                        <h4 class="process-step__title">Work Begins</h4>
+                        <p class="process-step__description">Track progress in real time. One point of contact.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">7</div>
+                        <h4 class="process-step__title">Daily Updates</h4>
+                        <p class="process-step__description">Photos & status posted to your portal. No chasing us.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">8</div>
+                        <h4 class="process-step__title">Final Walk</h4>
+                        <p class="process-step__description">Inspect, punch list, warranty.</p>
+                    </div>
+                </div>
+
+                <div class="process-notes">
+                    <div class="process-note">
+                        <div class="process-note__division">PROJECTS</div>
+                        <p class="process-note__text">Full 8-step process with design phase. Typical: 2-12mo</p>
+                    </div>
+                    <div class="process-note">
+                        <div class="process-note__division">TRADES</div>
+                        <p class="process-note__text">Streamlined for faster turnaround. Same portal access. Typical: 1-4 weeks</p>
+                    </div>
+                    <div class="process-note">
+                        <div class="process-note__division">MANAGEMENT</div>
+                        <p class="process-note__text">You see everything your contractors do. Full documentation. Typical: Project duration</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. STATS SECTION -->
+        <section class="stats-section">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center; color: white; margin-bottom: var(--spacing-2xl);">By The Numbers</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-item__value">500+</div>
+                        <div class="stat-item__label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-item__value">15+</div>
+                        <div class="stat-item__label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-item__value">4.9</div>
+                        <div class="stat-item__label">Star Rating</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-item__value">100%</div>
+                        <div class="stat-item__label">Portal Transparency</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. TESTIMONIALS SECTION -->
+        <section class="section testimonials-section">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center;">What Our Clients Say</h2>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-card__quote">"The portal changed everything. I could see exactly where my money was going and track progress daily. No surprises, no confusion. This is how all contractors should operate."</p>
+                        <div class="testimonial-card__author">
+                            <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=96&h=96&fit=crop&auto=format" alt="Jennifer M.">
+                            <div>
+                                <div class="testimonial-card__name">Jennifer M.</div>
+                                <div class="testimonial-card__service">ADU Construction — El Dorado Hills</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-card__quote">"Even for just a roof replacement, they gave me portal access. I got daily photos and could see the timeline in real time. Professional from start to finish."</p>
+                        <div class="testimonial-card__author">
+                            <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop&auto=format" alt="Robert K.">
+                            <div>
+                                <div class="testimonial-card__name">Robert K.</div>
+                                <div class="testimonial-card__service">Roof Replacement — Folsom</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-card__quote">"I wanted to use my own subs but needed someone to manage the project. Their project management service was perfect — same transparency, but I kept control of who did the work."</p>
+                        <div class="testimonial-card__author">
+                            <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=96&h=96&fit=crop&auto=format" alt="David L.">
+                            <div>
+                                <div class="testimonial-card__name">David L.</div>
+                                <div class="testimonial-card__service">Project Management — Sacramento</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: var(--spacing-2xl);">
+                    <a href="/reviews/" class="btn btn--secondary btn--lg"><i class="fas fa-star"></i> Read All Reviews</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. BEFORE/AFTER GALLERY -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center;">Our Work</h2>
+
+                <div class="gallery-filters">
+                    <button class="gallery-filter active">All</button>
+                    <button class="gallery-filter">Roofing</button>
+                    <button class="gallery-filter">HVAC</button>
+                    <button class="gallery-filter">ADU</button>
+                    <button class="gallery-filter">Remodel</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=600&h=450&fit=crop&auto=format" alt="Johnson ADU - Accessory Dwelling Unit in El Dorado Hills" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <div class="gallery-item__title">Johnson ADU</div>
+                            <div class="gallery-item__type">ADU Construction — El Dorado Hills</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?w=600&h=450&fit=crop&auto=format" alt="Smith Roof Replacement - New shingle roof in Folsom" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <div class="gallery-item__title">Smith Roof Replacement</div>
+                            <div class="gallery-item__type">Roofing — Folsom</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=450&fit=crop&auto=format" alt="Garcia Kitchen Remodel - Modern white kitchen in Roseville" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <div class="gallery-item__title">Garcia Kitchen Remodel</div>
+                            <div class="gallery-item__type">Remodel — Roseville</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&h=450&fit=crop&auto=format" alt="Wilson HVAC Install - New HVAC system in Sacramento" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <div class="gallery-item__title">Wilson HVAC Install</div>
+                            <div class="gallery-item__type">HVAC — Sacramento</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=450&fit=crop&auto=format" alt="Thompson Addition - Home addition framing in Cameron Park" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <div class="gallery-item__title">Thompson Addition</div>
+                            <div class="gallery-item__type">Home Addition — Cameron Park</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=450&fit=crop&auto=format" alt="Martinez Fire Hardening - Fire-resistant home in Auburn" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <div class="gallery-item__title">Martinez Fire Hardening</div>
+                            <div class="gallery-item__type">Fire Hardening — Auburn</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: var(--spacing-2xl);">
+                    <a href="/gallery/" class="btn btn--secondary btn--lg"><i class="fas fa-images"></i> View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. SERVICE AREAS SECTION -->
+        <section class="section section--alt">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center;">Service Areas</h2>
+                <p class="section__subtitle" style="text-align: center;">Proudly serving the greater Sacramento Area</p>
+
+                <div class="areas-grid">
+                    <a href="/sacramento/" class="area-link"><i class="fas fa-map-marker-alt"></i> Sacramento</a>
+                    <a href="/el-dorado-hills/" class="area-link"><i class="fas fa-map-marker-alt"></i> El Dorado Hills</a>
+                    <a href="/folsom/" class="area-link"><i class="fas fa-map-marker-alt"></i> Folsom</a>
+                    <a href="/roseville/" class="area-link"><i class="fas fa-map-marker-alt"></i> Roseville</a>
+                    <a href="/cameron-park/" class="area-link"><i class="fas fa-map-marker-alt"></i> Cameron Park</a>
+                    <a href="/rocklin/" class="area-link"><i class="fas fa-map-marker-alt"></i> Rocklin</a>
+                    <a href="/granite-bay/" class="area-link"><i class="fas fa-map-marker-alt"></i> Granite Bay</a>
+                    <a href="/auburn/" class="area-link"><i class="fas fa-map-marker-alt"></i> Auburn</a>
+                    <a href="/lincoln/" class="area-link"><i class="fas fa-map-marker-alt"></i> Lincoln</a>
+                    <a href="/placerville/" class="area-link"><i class="fas fa-map-marker-alt"></i> Placerville</a>
+                    <a href="/rancho-cordova/" class="area-link"><i class="fas fa-map-marker-alt"></i> Rancho Cordova</a>
+                    <a href="/citrus-heights/" class="area-link"><i class="fas fa-map-marker-alt"></i> Citrus Heights</a>
+                </div>
+
+                <div style="text-align: center; margin-top: var(--spacing-xl);">
+                    <a href="/service-area/" class="btn btn--secondary btn--lg"><i class="fas fa-map"></i> View All Service Areas</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. FAQ SECTION -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center;">Frequently Asked Questions</h2>
+
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>What services do you offer?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>We offer three divisions of service: <strong>Design-Build Projects</strong> (ADU construction, home additions, remodeling, fire hardening, electrification, commercial), <strong>Trade Services</strong> (roofing, HVAC, electrical, plumbing, concrete, framing), and <strong>Project Management</strong> (owner's representation, construction management, support services). Every service includes access to our client portal for full transparency.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Do I get portal access for smaller jobs like a roof repair?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Yes! Every job — from a panel upgrade to a full remodel — gets portal access. You'll see real-time updates, photos, budget tracking, and timeline visibility. The scope scales with the project, but the transparency never diminishes.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Are you licensed and insured?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Absolutely. Transparency Builders holds a valid California contractor's license (#XXXXXX) and carries full liability insurance ($2M coverage) and workers' compensation. We're happy to provide documentation upon request.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>What areas do you serve?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>We proudly serve the greater Sacramento area including Sacramento, El Dorado Hills, Folsom, Roseville, Cameron Park, Rocklin, Granite Bay, Auburn, Lincoln, Placerville, Rancho Cordova, and Citrus Heights. Not sure if we serve your area? Give us a call!</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>How do I get a free estimate?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Getting a free estimate is easy! Fill out the form on this page, call us at (916) 555-1234, or visit our <a href="/estimate/">estimate page</a>. We respond to all inquiries within 24 hours and schedule site visits at your convenience. All estimates are free with no obligation.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: var(--spacing-2xl);">
+                    <a href="/faq/" class="btn btn--secondary btn--lg"><i class="fas fa-question-circle"></i> View All FAQs</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 13. FINAL CTA SECTION -->
+        <section class="final-cta">
+            <div class="container">
+                <h2 class="section__title" style="text-align: center;">Ready to Get Started?</h2>
+                <p class="section__subtitle" style="text-align: center; max-width: 600px; margin: 0 auto;">Tell us about your project, and we'll be in touch within 24 hours.</p>
+
+                <form class="contact-form" id="homepage-form">
+                    <div class="form-row form-row--2col">
+                        <div class="form-group">
+                            <label class="form-label form-label--required" for="form-name">Full Name</label>
+                            <input type="text" id="form-name" name="name" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label form-label--required" for="form-phone">Phone Number</label>
+                            <input type="tel" id="form-phone" name="phone" class="form-input" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row form-row--2col">
+                        <div class="form-group">
+                            <label class="form-label" for="form-email">Email Address</label>
+                            <input type="email" id="form-email" name="email" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="form-address">Street Address</label>
+                            <input type="text" id="form-address" name="address" class="form-input">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label form-label--required" for="form-service">What do you need?</label>
+                        <select id="form-service" name="service" class="form-select" required>
+                            <option value="">Select a service...</option>
+                            <optgroup label="DESIGN-BUILD PROJECTS" class="form-optgroup">
+                                <option value="adu">ADU / Backyard Home</option>
+                                <option value="addition">Home Addition / Second Story</option>
+                                <option value="kitchen">Kitchen Remodel</option>
+                                <option value="bathroom">Bathroom Remodel</option>
+                                <option value="whole-home">Whole Home Remodel</option>
+                                <option value="fire-hardening">Fire Hardening / Zone 0</option>
+                                <option value="electrification">Home Electrification</option>
+                                <option value="commercial">Commercial Buildout</option>
+                            </optgroup>
+                            <optgroup label="TRADE SERVICES" class="form-optgroup">
+                                <option value="roofing">Roofing</option>
+                                <option value="hvac">HVAC / Air Conditioning</option>
+                                <option value="electrical">Electrical</option>
+                                <option value="plumbing">Plumbing</option>
+                                <option value="concrete">Concrete / Masonry</option>
+                                <option value="framing">Framing / Carpentry</option>
+                            </optgroup>
+                            <optgroup label="PROJECT MANAGEMENT" class="form-optgroup">
+                                <option value="owners-rep">Owner's Representation</option>
+                                <option value="construction-mgmt">Construction Management</option>
+                                <option value="permit-coord">Permit Coordination</option>
+                            </optgroup>
+                            <optgroup label="OTHER" class="form-optgroup">
+                                <option value="other">Other / Not Sure</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="form-message">Tell us about your project</label>
+                        <textarea id="form-message" name="message" class="form-textarea" rows="4" placeholder="Describe your project, timeline, budget, or any questions you have..."></textarea>
+                    </div>
+
+                    <input type="text" name="hp_field" class="form-hp" tabindex="-1" autocomplete="off" style="display: none;">
+
+                    <button type="submit" class="btn btn--primary btn--lg form-submit" style="width: 100%;">Get Free Estimate <i class="fas fa-arrow-right"></i></button>
+                    <p class="form-disclaimer" style="text-align: center; margin-top: var(--spacing-md);">By submitting this form, you agree to receive calls and texts from Transparency Builders. Your information is kept confidential and never shared.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 14. FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <div class="footer__logo">
+                        <span class="footer__logo-icon"><i class="fas fa-hard-hat"></i></span>
+                        <span>Transparency Builders</span>
+                    </div>
+                    <p class="footer__tagline">One contractor. Every trade. Total transparency. Design-build projects, trade services, and project management — all tracked in your personal client portal.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Google"><i class="fab fa-google"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Design-Build</h4>
+                    <nav class="footer__links">
+                        <a href="/projects/adu-construction/" class="footer__link">ADU Construction</a>
+                        <a href="/projects/home-additions/" class="footer__link">Home Additions</a>
+                        <a href="/projects/remodeling/" class="footer__link">Remodeling</a>
+                        <a href="/projects/fire-hardening/" class="footer__link">Fire Hardening</a>
+                        <a href="/projects/electrification/" class="footer__link">Electrification</a>
+                        <a href="/projects/commercial/" class="footer__link">Commercial</a>
+                    </nav>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Trade Services</h4>
+                    <nav class="footer__links">
+                        <a href="/trades/roofing/" class="footer__link">Roofing</a>
+                        <a href="/trades/hvac/" class="footer__link">HVAC</a>
+                        <a href="/trades/electrical/" class="footer__link">Electrical</a>
+                        <a href="/trades/plumbing/" class="footer__link">Plumbing</a>
+                        <a href="/trades/concrete/" class="footer__link">Concrete</a>
+                        <a href="/trades/framing/" class="footer__link">Framing</a>
+                    </nav>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Company</h4>
+                    <nav class="footer__links">
+                        <a href="/about/" class="footer__link">About Us</a>
+                        <a href="/reviews/" class="footer__link">Reviews</a>
+                        <a href="/portal/" class="footer__link">Client Portal</a>
+                        <a href="/california-programs/" class="footer__link">CA Programs</a>
+                        <a href="/faq/" class="footer__link">FAQ</a>
+                    </nav>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Contact</h4>
+                    <div class="footer__contact-item"><i class="fas fa-phone"></i> <a href="tel:(916) 555-1234">(916) 555-1234</a></div>
+                    <div class="footer__contact-item"><i class="fas fa-envelope"></i> <a href="mailto:info@transparencybuilders.com">info@transparencybuilders.com</a></div>
+                    <div class="footer__contact-item"><i class="fas fa-clock"></i> Mon-Fri 7AM-6PM</div>
+                    <div class="footer__contact-item"><i class="fas fa-map-marker-alt"></i> Serving Sacramento Area</div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Transparency Builders. All rights reserved. CA License #XXXXXX</p>
+                <nav class="footer__legal">
+                    <a href="/privacy/">Privacy Policy</a>
+                    <a href="/terms/">Terms of Service</a>
+                    <a href="/sitemap/">Sitemap</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            const isExpanded = this.getAttribute('aria-expanded') === 'true';
+            this.setAttribute('aria-expanded', !isExpanded);
+            document.querySelector('.main-nav').classList.toggle('active');
+        });
+
+        // FAQ accordion functionality
+        document.querySelectorAll('.faq-item__question').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                const answer = item.querySelector('.faq-item__answer');
+                const isActive = item.classList.contains('active');
+
+                // Close all other items
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                        otherItem.querySelector('.faq-item__question').setAttribute('aria-expanded', 'false');
+                        otherItem.querySelector('.faq-item__answer').style.display = 'none';
+                    }
+                });
+
+                // Toggle current item
+                item.classList.toggle('active');
+                button.setAttribute('aria-expanded', !isActive);
+                answer.style.display = isActive ? 'none' : 'block';
+            });
+        });
+
+        // Gallery filter functionality
+        document.querySelectorAll('.gallery-filter').forEach(filter => {
+            filter.addEventListener('click', function() {
+                document.querySelectorAll('.gallery-filter').forEach(f => f.classList.remove('active'));
+                this.classList.add('active');
+                // Filter logic would go here
+            });
+        });
+
+        // Form submission handler
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your interest! We will contact you within 24 hours to discuss your project.');
+                this.reset();
+            });
+        });
+    </script>
+</body>
+</html>
